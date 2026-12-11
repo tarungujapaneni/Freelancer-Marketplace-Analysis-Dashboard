@@ -99,7 +99,7 @@ It converts raw freelancer marketplace data into an interactive visual report th
 
 ## Dashboard Preview
 
-![Freelancer Marketplace Analysis Dashboard](Images/dashboard.png)
+![Freelancer Marketplace Analysis Dashboard](Freelancers Analysis Dashboard.png)
 
 ## Skills Demonstrated
 
