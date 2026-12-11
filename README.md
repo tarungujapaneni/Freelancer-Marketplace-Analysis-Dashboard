@@ -97,9 +97,6 @@ This project demonstrates practical Excel data analytics skills, including data 
 
 It converts raw freelancer marketplace data into an interactive visual report that makes business analysis easier.
 
-## Dashboard Preview
-
-![Freelancer Marketplace Analysis Dashboard](Freelancers Analysis Dashboard.png)
 
 ## Skills Demonstrated
 
